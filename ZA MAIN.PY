@@ -1,0 +1,1 @@
+num=int(input("Test my number selec"))
